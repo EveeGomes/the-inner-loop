@@ -1,0 +1,23 @@
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Assets/
+
+# Keep Content/ (Blueprints, DataTables, GameplayEffects, main Map)
+# Only ignore test/sandbox maps if any
+Content/Maps/Test_*.umap
+
+# Rider & Visual Studio
+.idea/
+*.DotSettings.user
+.vs/
+.vscode/
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
